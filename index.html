@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Бесплатная слот-игра для Telegram. Крути барабаны и собирай комбинации!">
+  <title>Золотой шанс — слот</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Золотой шанс — главная"><span class="brand-mark">✦</span><span>ЗОЛОТОЙ<br><b>ШАНС</b></span></a>
+      <div class="wallet" aria-label="Баланс монет"><span class="coin">●</span><span id="balance">50</span><small>МОНЕТ</small></div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><span></span> ИГРА БЕЗ ДЕНЕГ <span></span></div>
+      <h1>Поймай свой<br><em>джекпот</em></h1>
+      <p>Три одинаковых символа — и удача на твоей стороне</p>
+    </section>
+
+    <section class="machine-wrap" aria-label="Игровой слот">
+      <div class="machine-glow"></div>
+      <div class="machine">
+        <div class="machine-top"><div class="top-bulb"></div><span>LUCKY 777</span><div class="top-bulb"></div></div>
+        <div class="marquee"><span>✦</span> GOLDEN CHANCE <span>✦</span></div>
+        <div class="slot-body">
+          <div class="reel-window" aria-label="Результат прокрутки">
+            <div class="reel" id="reel0">🍒</div><div class="reel" id="reel1">🍋</div><div class="reel" id="reel2">7️⃣</div>
+            <div class="payline"></div>
+          </div>
+          <div class="lever-area"><div class="lever-joint"></div><button id="lever" class="lever" aria-label="Потянуть рычаг для прокрутки"><span class="lever-stick"></span><span class="lever-knob"></span></button><span class="lever-label">PLAY</span></div>
+        </div>
+        <div class="machine-base"><div class="base-lights"><i></i><i></i><i></i><i></i><i></i></div><div class="base-display" id="machineMessage">УДАЧИ!</div></div>
+      </div>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+    </section>
+
+    <div class="controls">
+      <button id="spinButton" class="spin-button"><span class="button-icon">↻</span><span>КРУТИТЬ</span><b>−1 <span class="coin">●</span></b></button>
+      <div class="free-note"><span class="sparkle">✦</span> Каждый день +50 бесплатных монет <span class="sparkle">✦</span></div>
+    </div>
+
+    <section class="payout-card">
+      <div class="section-heading"><span>ТАБЛИЦА ВЫПЛАТ</span><span class="heading-line"></span><span class="tiny-star">✦</span></div>
+      <div class="payout-grid">
+        <div class="payout-item"><span class="payout-symbol">🍒</span><span class="payout-combo">🍒 🍒 🍒</span><strong>×5</strong></div>
+        <div class="payout-item"><span class="payout-symbol">🍋</span><span class="payout-combo">🍋 🍋 🍋</span><strong>×8</strong></div>
+        <div class="payout-item"><span class="payout-symbol bar-symbol">BAR</span><span class="payout-combo">BAR BAR BAR</span><strong>×15</strong></div>
+        <div class="payout-item jackpot-item"><span class="payout-symbol seven-symbol">7</span><span class="payout-combo">7 7 7</span><strong>×35</strong></div>
+      </div>
+      <p class="payout-footnote">Три одинаковых символа на центральной линии</p>
+    </section>
+    <footer><span>✦</span> Только для развлечения <span class="footer-dot">·</span> Без ставок и денежных призов <span>✦</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
